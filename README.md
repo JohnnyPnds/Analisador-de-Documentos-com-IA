@@ -26,7 +26,7 @@ O software foi desenvolvido seguindo as melhores práticas de modularização e 
 ## ⚙️ Configuração e Instalação
 
 1. Clonar o Repositório
-git clone [https://github.com/JohnnyPnds/rag-document-analyzer.git](https://github.com/JohnnyPnds/rag-document-analyzer.git)
+git clone [https://github.com/JohnnyPnds/Analisador-de-Documentos-com-IA](https://github.com/JohnnyPnds/Analisador-de-Documentos-com-IA)
 cd rag-document-analyzer
 2. Variáveis de Ambiente
 Crie um arquivo .env na raiz do projeto e adicione sua chave da Groq:
