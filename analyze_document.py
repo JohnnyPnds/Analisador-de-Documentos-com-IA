@@ -35,6 +35,7 @@ def buscar_resposta(vector_store, pergunta):
     
     prompt_sistema = f"""
     Você é um acadêmico especialista. Use o contexto abaixo para responder em PORTUGUÊS.
+    Responda apenas com base no contexto. Se a resposta não estiver no contexto, diga que não encontrou essa informação no documento.
     CONTEXTO: {contexto}
     PERGUNTA: {pergunta}
     """
