@@ -23,20 +23,37 @@ O software foi desenvolvido seguindo as melhores práticas de modularização e 
 - **Banco de Dados:** ChromaDB (Vector Store)
 - **Modelos de IA:** HuggingFace (Embeddings) e Llama 3.1 (LLM)
 
-## ⚙️ Configuração e Instalação
+## ⚙️ Como executar
 
-1. Clonar o Repositório
-git clone [https://github.com/JohnnyPnds/Analisador-de-Documentos-com-IA](https://github.com/JohnnyPnds/Analisador-de-Documentos-com-IA)
-cd rag-document-analyzer
-2. Variáveis de Ambiente
-Crie um arquivo .env na raiz do projeto e adicione sua chave da Groq:
+1. Clone o repositório:
 
-Plaintext
+```bash
+git clone https://github.com/JohnnyPnds/Analisador-de-Documentos-com-IA.git
+cd Analisador-de-Documentos-com-IA
+```
+
+2. Crie um arquivo `.env` na raiz do projeto com a sua chave da Groq:
+
+```
 GROQ_API_KEY=sua_chave_aqui
-3. Instalar Dependências
-pip install -r requirements.txt
-4. Executar a Aplicação
-Para rodar a interface web:
+```
 
+3. Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Execute a interface web:
+
+```bash
 streamlit run app.py
-Desenvolvido por João Vitor Paro Nunes dos Santos Estudante de Ciência da Computação @ Universidade Presbiteriana Mackenzie
+```
+
+## 📌 Status
+
+Projeto de estudo desenvolvido em maio de 2026 para aprender na prática a arquitetura RAG. Quando o documento não contém a informação pedida, o modelo é instruído a dizer isso em vez de inventar uma resposta.
+
+---
+
+Desenvolvido por **João Vitor Paro Nunes dos Santos**, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie · [LinkedIn](https://www.linkedin.com/in/joaov-paro)
